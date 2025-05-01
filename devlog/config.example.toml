@@ -1,0 +1,6 @@
+# Example config for DevLog Studio
+# Copy to devlog.toml and tweak paths.
+
+logs = ["logs/"]
+out = "out/"
+
