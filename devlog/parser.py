@@ -47,11 +47,10 @@ def extract_entries(paths: Iterable[Path]) -> List[Entry]:
     for p in paths:
         if p.is_dir():
             entries.extend(extract_entries(p.glob("**/*.md")))
-        elif p.suffix.lower() == ".md":
+        elif p.is_file() and p.suffix.lower() == ".md":
             try:
                 entries.extend(parse_note(p.read_text(encoding="utf-8"), str(p)))
             except Exception:
                 # Be tolerant to broken notes
                 continue
     return entries
-
