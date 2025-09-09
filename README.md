@@ -18,6 +18,7 @@ I often keep scattered notes about bugs, ideas, and mini-milestones. This tool o
 ```bash
 python3 -m devlog.cli scan logs/ --out out/
 python3 -m devlog.cli timeline logs/ --out out/
+python3 -m devlog.cli tags logs/ --out out/
 ```
 
 ## Project layout
@@ -32,3 +33,4 @@ logs/
 out/
 ```
 
+If you prefer a Makefile, try `make scan OUT=out-dev`.
